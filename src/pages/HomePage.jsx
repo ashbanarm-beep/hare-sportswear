@@ -240,12 +240,12 @@ export default function HomePage() {
             to="/products"
             className="inline-flex items-center gap-2 text-sm font-bold text-[#FF751F] hover:text-[#E65E08] transition-colors"
           >
-            <span>View Complete 32-Product Catalog</span>
+            <span>View Complete 44-Product Catalog</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
           
           {/* Category 1: Teamwear */}
           <Link
@@ -340,7 +340,38 @@ export default function HomePage() {
             </div>
           </Link>
 
-          {/* Category 4: Sports Caps & Headwear (NEW) */}
+          {/* Category 4: Lifestyle Clothing */}
+          <Link
+            to="/products/lifestyle-clothing"
+            className="group relative rounded-3xl overflow-hidden bg-white border border-[#E5DFD5] hover:border-[#FF751F]/50 transition-all duration-300 flex flex-col min-h-[420px] h-auto shadow-sm hover:shadow-xl"
+          >
+            <div className="relative h-56 overflow-hidden bg-white p-4 flex items-center justify-center border-b border-[#E5DFD5]">
+              <img
+                src="/images/products/product-40-comfy-tshirt.jpg"
+                alt="Lifestyle Clothing Collection"
+                className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+              />
+              <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-white/95 backdrop-blur-md border border-[#E5DFD5] text-[#FF751F] shadow-sm">
+                T-Shirts • Shorts • Polos • Trousers
+              </span>
+            </div>
+            <div className="p-4 flex-1 flex flex-col justify-between bg-white">
+              <div>
+                <h3 className="text-lg font-display font-bold text-[#1A1A1A] group-hover:text-[#FF751F] transition-colors">
+                  Lifestyle Clothing
+                </h3>
+                <p className="text-xs text-[#595856] mt-1.5 line-clamp-2">
+                  Comfy T-shirts, comfy shorts, heavyweight sweatshirts, relaxed trousers, and breathable pique polo shirts.
+                </p>
+              </div>
+              <div className="flex items-center justify-between text-xs text-[#FF751F] font-bold pt-3 border-t border-[#E5DFD5]">
+                <span>Explore Lifestyle Line</span>
+                <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </div>
+          </Link>
+
+          {/* Category 5: Sports Caps & Headwear */}
           <Link
             to="/products/sports-caps"
             className="group relative rounded-3xl overflow-hidden bg-white border border-[#E5DFD5] hover:border-[#FF751F]/50 transition-all duration-300 flex flex-col min-h-[420px] h-auto shadow-sm hover:shadow-xl"

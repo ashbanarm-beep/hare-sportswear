@@ -78,6 +78,14 @@ export default function Navbar() {
       color: 'text-blue-600 bg-blue-50'
     },
     {
+      name: 'Lifestyle Clothing',
+      path: '/products/lifestyle-clothing',
+      desc: 'Comfy T-shirts, comfy shorts, sweatshirts, relaxed trousers & polo shirts',
+      badge: 'Lifestyle Line',
+      icon: Shirt,
+      color: 'text-teal-600 bg-teal-50'
+    },
+    {
       name: 'Sports Caps & Headwear',
       path: '/products/sports-caps',
       desc: 'Laser-perforated baseball caps, athletic running visors & thermal beanies',
@@ -179,6 +187,8 @@ export default function Navbar() {
                           to={cat.path}
                           onClick={() => setProductsDropdownOpen(false)}
                           className={`flex items-start gap-2.5 p-2.5 rounded-xl border transition group ${
+                            idx === productCategories.length - 1 && productCategories.length % 2 === 1 ? 'col-span-2' : ''
+                          } ${
                             isCurrent
                               ? 'bg-[#FF751F]/5 border-[#FF751F]/50'
                               : 'border-transparent hover:border-[#FF751F]/30 hover:bg-[#FAF8F3]'

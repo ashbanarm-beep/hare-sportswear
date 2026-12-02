@@ -73,8 +73,8 @@ export default function AdminProductManager() {
         </div>
         <div className="p-4 rounded-2xl bg-[#141210] border border-white/10">
           <span className="text-[11px] font-bold text-stone-400 uppercase tracking-wider block">Production Categories</span>
-          <span className="text-2xl sm:text-3xl font-display font-black text-[#FF751F] mt-1 block">7</span>
-          <span className="text-[10px] text-stone-400 font-mono mt-1 block">Teamwear to Combat</span>
+          <span className="text-2xl sm:text-3xl font-display font-black text-[#FF751F] mt-1 block">{categories.length - 1}</span>
+          <span className="text-[10px] text-stone-400 font-mono mt-1 block">Teamwear, Lifestyle &amp; Combat</span>
         </div>
         <div className="p-4 rounded-2xl bg-[#141210] border border-white/10">
           <span className="text-[11px] font-bold text-stone-400 uppercase tracking-wider block">Rapid Sample Window</span>

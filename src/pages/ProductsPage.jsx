@@ -4,7 +4,7 @@ import {
   Search, Filter, SlidersHorizontal, Check, Eye, 
   ArrowRight, Sparkles, Layers, ShieldCheck, X, ChevronRight, Home 
 } from 'lucide-react';
-import { products, categories, equipmentSubcategories, activewearSubcategories, womensSubcategories, sportsCapsSubcategories, materialTypes } from '../data/products';
+import { products, categories, equipmentSubcategories, activewearSubcategories, womensSubcategories, lifestyleSubcategories, sportsCapsSubcategories, materialTypes } from '../data/products';
 import ProductDetailModal from '../components/products/ProductDetailModal';
 import DynamicPageContent from '../components/cms/DynamicPageContent';
 import PageFAQSection from '../components/common/PageFAQSection';
@@ -44,6 +44,7 @@ export default function ProductsPage() {
     if (selectedCategory === 'equipment') return 'all-equipment';
     if (selectedCategory === 'womens-activewear') return 'all-womens';
     if (selectedCategory === 'activewear') return 'all-activewear';
+    if (selectedCategory === 'lifestyle-clothing') return 'all-lifestyle';
     if (selectedCategory === 'sports-caps') return 'all-caps';
     return 'all';
   }, [selectedCategory, routeSub]);
@@ -96,6 +97,11 @@ export default function ProductsPage() {
           selectedSubcategory === 'all-activewear' || 
           selectedSubcategory === 'all' || 
           item.subcategory === selectedSubcategory;
+      } else if (selectedCategory === 'lifestyle-clothing') {
+        matchesSubcategory = 
+          selectedSubcategory === 'all-lifestyle' || 
+          selectedSubcategory === 'all' || 
+          item.subcategory === selectedSubcategory;
       } else if (selectedCategory === 'sports-caps') {
         matchesSubcategory = 
           selectedSubcategory === 'all-caps' || 
@@ -130,6 +136,7 @@ export default function ProductsPage() {
       subId === 'all-equipment' || 
       subId === 'all-womens' || 
       subId === 'all-activewear' || 
+      subId === 'all-lifestyle' || 
       subId === 'all-caps';
 
     if (isAll) {
@@ -153,6 +160,7 @@ export default function ProductsPage() {
     const allSubs = [
       ...womensSubcategories,
       ...activewearSubcategories,
+      ...lifestyleSubcategories,
       ...sportsCapsSubcategories,
       ...equipmentSubcategories
     ];
@@ -296,7 +304,7 @@ export default function ProductsPage() {
                 </Link>
                 <ChevronRight className="w-3 h-3 text-[#C4BDAF]" />
                 <span className="font-semibold text-[#1A1A1A]">
-                  {[...womensSubcategories, ...activewearSubcategories, ...sportsCapsSubcategories, ...equipmentSubcategories].find(s => s.id === selectedSubcategory)?.name || selectedSubcategory}
+                  {[...womensSubcategories, ...activewearSubcategories, ...lifestyleSubcategories, ...sportsCapsSubcategories, ...equipmentSubcategories].find(s => s.id === selectedSubcategory)?.name || selectedSubcategory}
                 </span>
               </>
             ) : (
@@ -319,11 +327,13 @@ export default function ProductsPage() {
                 ? "Women's Technical Apparel Line"
                 : selectedCategory === 'activewear'
                   ? "Men's Activewear & Training Line"
-                  : selectedCategory === 'sports-caps'
-                    ? "Sports Caps & Athletic Headwear Division"
-                    : selectedCategory === 'equipment'
-                      ? "Sports Equipment, Combat & Protective Goods"
-                      : "OEM / ODM Manufacturing Catalog"}
+                  : selectedCategory === 'lifestyle-clothing'
+                    ? "Lifestyle & Everyday Athleisure Division"
+                    : selectedCategory === 'sports-caps'
+                      ? "Sports Caps & Athletic Headwear Division"
+                      : selectedCategory === 'equipment'
+                        ? "Sports Equipment, Combat & Protective Goods"
+                        : "OEM / ODM Manufacturing Catalog"}
           </span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-display font-extrabold text-[#1A1A1A]">
@@ -333,11 +343,13 @@ export default function ProductsPage() {
               ? "Sports Bras & Women's Activewear"
               : selectedCategory === 'activewear'
                 ? "Men's Activewear & Training"
-                : selectedCategory === 'sports-caps'
-                  ? "Sports Caps & Athletic Headwear"
-                  : selectedCategory === 'equipment'
-                    ? "Sports Equipment & Athletic Goods"
-                    : "Wholesale Products & Technical Apparel"}
+                : selectedCategory === 'lifestyle-clothing'
+                  ? "Lifestyle Clothing & Athleisure"
+                  : selectedCategory === 'sports-caps'
+                    ? "Sports Caps & Athletic Headwear"
+                    : selectedCategory === 'equipment'
+                      ? "Sports Equipment & Athletic Goods"
+                      : "Wholesale Products & Technical Apparel"}
         </h1>
         <p className="text-sm sm:text-base text-[#595856] max-w-3xl leading-relaxed">
           {selectedCategory === 'teamwear'
@@ -346,11 +358,13 @@ export default function ProductsPage() {
               ? "Engineered specifically for women's athletic silhouettes, high-impact bust support, and squat-proof compression. Strictly dedicated to women's apparel with bespoke tech pack grading, custom molded pads, and zero men's options."
               : selectedCategory === 'activewear'
                 ? "Engineered specifically for men's athletic training, heavy lifting, and gym streetwear. Strictly dedicated to men's cuts, reinforced bar-tacks, heavy French Terry, and compression rashguards with zero women's garments mixed in."
-                : selectedCategory === 'sports-caps'
-                  ? "OEM / ODM custom sports caps, athletic running visors, and thermal knit beanies. Manufactured with laser-cut perforations, quick-dry performance sweatbands, and precision 3D Tajima embroidery for athletic teams, tournaments, and lifestyle brands."
-                  : selectedCategory === 'equipment'
-                    ? "Tournament-grade sports equipment, FIFA-spec match soccer balls, carbon shin guards, wrestling championship belts, combat gear, and gym fitness accessories exported globally from Sialkot."
-                    : "Explore our core manufacturing lines across sublimated teamwear, activewear, and athletic goods. All styles can be completely customized with your brand's labels, tech packs, PMS colors, and fabric specifications."}
+                : selectedCategory === 'lifestyle-clothing'
+                  ? "Custom private-label lifestyle essentials including comfy t-shirts, French terry comfy shorts, heavyweight sweatshirts, relaxed trousers, and breathable pique polo shirts. Pre-shrunk, enzyme-washed cotton and poly-cotton blends tailored for brands and clubs."
+                  : selectedCategory === 'sports-caps'
+                    ? "OEM / ODM custom sports caps, athletic running visors, and thermal knit beanies. Manufactured with laser-cut perforations, quick-dry performance sweatbands, and precision 3D Tajima embroidery for athletic teams, tournaments, and lifestyle brands."
+                    : selectedCategory === 'equipment'
+                      ? "Tournament-grade sports equipment, FIFA-spec match soccer balls, carbon shin guards, wrestling championship belts, combat gear, and gym fitness accessories exported globally from Sialkot."
+                      : "Explore our core manufacturing lines across sublimated teamwear, activewear, lifestyle clothing, and athletic goods. All styles can be completely customized with your brand's labels, tech packs, PMS colors, and fabric specifications."}
         </p>
       </div>
 
@@ -470,6 +484,36 @@ export default function ProductsPage() {
           <div className="hidden sm:flex items-center gap-1.5 text-[11px] text-blue-700 bg-blue-50 px-3 py-1 rounded-xl border border-blue-200/80 font-medium">
             <ShieldCheck className="w-3.5 h-3.5 text-blue-600" />
             <span>Strictly Dedicated Men's Athletic Patterns • Zero Women's Styles</span>
+          </div>
+        </div>
+      )}
+
+      {/* Lifestyle Clothing Division Subcategories (Shown when Lifestyle Clothing is selected) */}
+      {selectedCategory === 'lifestyle-clothing' && (
+        <div className="flex items-center justify-between gap-2 overflow-x-auto pb-2 scrollbar-none animate-fadeIn flex-wrap">
+          <div className="flex items-center gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#8A847A] whitespace-nowrap mr-1 flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-[#FF751F]"></span>
+              <span>Lifestyle Line:</span>
+            </span>
+            {lifestyleSubcategories.map((sub) => (
+              <button
+                key={sub.id}
+                onClick={() => handleSubcategoryChange(sub.id)}
+                className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                  selectedSubcategory === sub.id
+                    ? 'bg-[#1A1A1A] text-white font-bold shadow-sm'
+                    : 'bg-white border border-[#E5DFD5] text-[#595856] hover:text-[#1A1A1A] hover:bg-[#FAF8F3]'
+                }`}
+              >
+                {sub.name}
+              </button>
+            ))}
+          </div>
+
+          <div className="hidden sm:flex items-center gap-1.5 text-[11px] text-[#FF751F] bg-[#FF751F]/10 px-3 py-1 rounded-xl border border-[#FF751F]/20 font-medium">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#FF751F]" />
+            <span>Combed Cotton &bull; French Terry &bull; Pique Knit • Custom PMS Dyeing</span>
           </div>
         </div>
       )}

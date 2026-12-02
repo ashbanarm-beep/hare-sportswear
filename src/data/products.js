@@ -1,10 +1,20 @@
 export const categories = [
-  { id: 'all', name: 'All Products', count: 39 },
+  { id: 'all', name: 'All Products', count: 44 },
   { id: 'teamwear', name: 'Teamwear', count: 6 },
   { id: 'womens-activewear', name: "Sports Bras & Women's Activewear", count: 4 },
   { id: 'activewear', name: "Men's Activewear & Training", count: 5 },
+  { id: 'lifestyle-clothing', name: 'Lifestyle Clothing', count: 5 },
   { id: 'sports-caps', name: 'Sports Caps & Headwear', count: 3 },
   { id: 'equipment', name: 'Sports Equipment & Goods', count: 21 },
+];
+
+export const lifestyleSubcategories = [
+  { id: 'all-lifestyle', name: 'All Lifestyle Clothing' },
+  { id: 'comfy-tshirts', name: 'Comfy T-Shirts' },
+  { id: 'comfy-shorts', name: 'Comfy Shorts' },
+  { id: 'sweatshirts', name: 'Sweatshirts' },
+  { id: 'relaxed-trousers', name: 'Relaxed Trousers' },
+  { id: 'polo-shirts', name: 'Polo Shirts' },
 ];
 
 export const sportsCapsSubcategories = [
@@ -63,7 +73,9 @@ export const materialTypes = [
   'Breathable Poly-Cotton & Laser-Cut Mesh',
   'Ultra-Lightweight Hydrophobic Poly Blend',
   'Thermal Ribbed Acrylic / Elastane Knit',
-  'High-Impact Carbon Fiber & EVA Cushion'
+  'High-Impact Carbon Fiber & EVA Cushion',
+  '100% Combed Ring-Spun Cotton',
+  'Cotton-Polyester Pique Knit'
 ];
 
 export const products = [
@@ -1383,5 +1395,160 @@ export const products = [
       'Custom Retail Presentation Box or Mesh Drawstring Carrier Pouch'
     ],
     sizes: ['XS (Kids <120cm)', 'S (Youth 120-140cm)', 'M (Adult 140-165cm)', 'L (Pro Adult 165-190cm)']
+  },
+  {
+    id: 'prod-40',
+    name: 'Comfy T-Shirts',
+    category: 'lifestyle-clothing',
+    subcategory: 'comfy-tshirts',
+    gender: 'unisex',
+    sport: 'Lifestyle / Athleisure / Casual',
+    badge: 'Soft Touch',
+    material: '100% Combed Ring-Spun Cotton',
+    gsm: '220 - 240 GSM Heavy Jersey',
+    moq: '50 Pcs',
+    leadTime: '10-14 Days',
+    image: '/images/products/product-40-comfy-tshirt.jpg',
+    gallery: [
+      '/images/products/product-40-comfy-tshirt.jpg'
+    ],
+    description: 'Ultra-soft everyday lifestyle t-shirts engineered from bio-washed combed ring-spun cotton jersey. Designed with a relaxed modern drape, reinforced ribbed crew neck collar, and pre-shrunk finish for athleisure brands, corporate merch, and sports clubs.',
+    features: [
+      'Bio-washed enzyme finish for pill-resistant, ultra-soft hand-feel',
+      'Pre-shrunk single jersey fabric maintains shape after repeated laundering',
+      'High-density 1x1 ribbed crew neck with internal shoulder-to-shoulder tape',
+      'Double-needle coverstitching on sleeve cuffs and bottom hem'
+    ],
+    customizationOptions: [
+      'High-Density Puff & Plastisol Screen Printing',
+      'Direct Tajima Embroidery & Woven Hem Labels',
+      'Custom Pantone Reactive Dyeing & Acid/Enzyme Washes',
+      'Custom Printed Neck Tags & Retail Polybag Packaging'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-41',
+    name: 'Comfy Shorts',
+    category: 'lifestyle-clothing',
+    subcategory: 'comfy-shorts',
+    gender: 'unisex',
+    sport: 'Lifestyle / Lounge / Recovery',
+    badge: 'Best Seller',
+    material: 'Heavyweight French Terry',
+    gsm: '300 GSM Loopback French Terry',
+    moq: '50 Pcs',
+    leadTime: '12-15 Days',
+    image: '/images/products/product-41-comfy-shorts.jpg',
+    gallery: [
+      '/images/products/product-41-comfy-shorts.jpg'
+    ],
+    description: 'Relaxed everyday lifestyle shorts crafted from breathable 300 GSM loopback French Terry cotton. Built for all-day comfort, travel, and post-training recovery with an elasticated drawstring waistband and deep reinforced side-seam pockets.',
+    features: [
+      'Soft breathable loopback French Terry interior suitable for year-round wear',
+      'Multi-needle stitched elastic waistband with custom-tipped flat drawcord',
+      'Deep jersey-lined side pockets plus optional rear welt pocket',
+      'Reinforced bar-tack stitching at pocket corners for long-term durability'
+    ],
+    customizationOptions: [
+      '3D Silicone Heat Transfer or Direct Embroidery Crest',
+      'Custom Engraved Metal Aglets & Branded Drawcords',
+      'Custom Pantone Piece-Dyeing & Pigment Wash Effects',
+      'Private Label Woven Waistband & Care Tags'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL']
+  },
+  {
+    id: 'prod-42',
+    name: 'Sweatshirt',
+    category: 'lifestyle-clothing',
+    subcategory: 'sweatshirts',
+    gender: 'unisex',
+    sport: 'Lifestyle / Streetwear / Team Travel',
+    badge: 'Heavyweight',
+    material: 'Heavyweight French Terry',
+    gsm: '380 - 420 GSM Brushed Fleece',
+    moq: '50 Pcs',
+    leadTime: '12-16 Days',
+    image: '/images/products/product-42-sweatshirt.jpg',
+    gallery: [
+      '/images/products/product-42-sweatshirt.jpg'
+    ],
+    description: 'Premium heavyweight crewneck lifestyle sweatshirt featuring a structured boxy drop-shoulder silhouette and plush brushed fleece interior. Ideal for streetwear collections, athletic travel kits, and private-label lifestyle lines.',
+    features: [
+      'Dense 380-420 GSM cotton-rich brushed fleece for superior warmth and structure',
+      'Thick 2x2 ribbed collar, cuffs, and waistband with elastane recovery',
+      'Half-moon back neck yoke with clean flatlock seam detailing',
+      'Pre-shrunk, low-shrinkage combed cotton face ideal for crisp decoration'
+    ],
+    customizationOptions: [
+      'Chenille Applique, Puff Print & Multi-Head Embroidery',
+      'Custom Pantone Reactive or Garment-Dyed Colorways',
+      'Side-Seam Ribbed Gusset Panels for Athletic Mobility',
+      'Custom Woven Neck Labels & Branded Packaging'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-43',
+    name: 'Relaxed Trousers',
+    category: 'lifestyle-clothing',
+    subcategory: 'relaxed-trousers',
+    gender: 'unisex',
+    sport: 'Lifestyle / Travel / Lounge',
+    badge: 'Modern Fit',
+    material: 'Heavyweight French Terry',
+    gsm: '320 - 340 GSM Cotton Fleece',
+    moq: '50 Pcs',
+    leadTime: '12-16 Days',
+    image: '/images/products/product-43-relaxed-trousers.jpg',
+    gallery: [
+      '/images/products/product-43-relaxed-trousers.jpg'
+    ],
+    description: 'Contemporary wide-leg and straight-cut relaxed lifestyle trousers engineered for effortless drape and travel comfort. Tailored from smooth 320-340 GSM cotton French Terry with an encapsulated elastic waist and clean open-hem finish.',
+    features: [
+      'Clean open-hem straight/relaxed leg silhouette with tailored front drape',
+      'Encapsulated elastic waistband with internal or external cotton drawcord',
+      'Deep concealed side pockets and optional zippered rear travel pocket',
+      'Pre-shrunk cotton-rich blend resists knee bagging during extended wear'
+    ],
+    customizationOptions: [
+      'Subtle Tonal Embroidery or Matte Silicone Patch',
+      'Pin-Tuck Front Seam or Piping Contrast Trim Options',
+      'Custom Inseam Grading & Pantone Color Matching',
+      'Custom Branded Aglets & Private Label Tags'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL']
+  },
+  {
+    id: 'prod-44',
+    name: 'Polo Shirts',
+    category: 'lifestyle-clothing',
+    subcategory: 'polo-shirts',
+    gender: 'unisex',
+    sport: 'Club Travel / Golf / Lifestyle',
+    badge: 'Club Classic',
+    material: 'Cotton-Polyester Pique Knit',
+    gsm: '210 - 230 GSM Breathable Pique',
+    moq: '50 Pcs',
+    leadTime: '10-14 Days',
+    image: '/images/products/product-44-polo-shirt.jpg',
+    gallery: [
+      '/images/products/product-44-polo-shirt.jpg'
+    ],
+    description: 'Crisp, structured lifestyle and club travel polo shirts manufactured from breathable 220 GSM honeycomb cotton-poly pique knit. Designed with an anti-curl flat-knit collar, neat 2- or 3-button placket, and side-split vented hem for smart-casual and team presentation wear.',
+    features: [
+      'Breathable textured pique weave balances natural cotton comfort with quick-dry durability',
+      'Anti-curl flat-knit collar and ribbed sleeve cuffs hold shape wash after wash',
+      'Reinforced box placket with custom dyed-to-match matte buttons',
+      'Side-seam vents with herringbone twill tape reinforcement'
+    ],
+    customizationOptions: [
+      'High-Precision Tajima Left-Chest Club Crest Embroidery',
+      'Custom Jacquard Tipping on Collar & Sleeve Cuffs',
+      'Laser-Engraved Branded Buttons & Woven Neck Label',
+      '100% Cotton, CVC Pique, or Performance Dry-Fit Pique Options'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
   }
 ];

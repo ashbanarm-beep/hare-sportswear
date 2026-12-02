@@ -147,6 +147,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/products/lifestyle-clothing" className="hover:text-[#FF751F] transition-colors">
+                  Lifestyle Clothing
+                </Link>
+              </li>
+              <li>
                 <Link to="/products/sports-caps" className="hover:text-[#FF751F] transition-colors">
                   Sports Caps &amp; Headwear
                 </Link>
@@ -178,7 +183,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/products" className="text-[#FF751F] hover:underline font-semibold flex items-center gap-1">
-                  <span>Explore 34-Product Catalog</span>
+                  <span>Explore 44-Product Catalog</span>
                   <ArrowRight className="w-3 h-3" />
                 </Link>
               </li>

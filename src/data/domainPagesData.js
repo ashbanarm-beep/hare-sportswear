@@ -35,7 +35,16 @@ export const DOMAIN_PAGES = [
     group: 'core',
     category: 'Core Platform',
     icon: '👕',
-    publicDesc: 'Browse 39+ wholesale manufacturing styles: sublimated team match jerseys, sports bras, and combat gear'
+    publicDesc: 'Browse 44+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, sports bras, and combat gear'
+  },
+  {
+    id: 'products-lifestyle-clothing',
+    name: 'Lifestyle Clothing Catalog',
+    path: '/products/lifestyle-clothing',
+    group: 'core',
+    category: 'Core Platform',
+    icon: '🧥',
+    publicDesc: 'Comfy T-shirts, comfy shorts, heavyweight sweatshirts, relaxed trousers, and breathable pique polo shirts'
   },
   {
     id: 'products-teamwear',
