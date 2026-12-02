@@ -35,7 +35,7 @@ export const DOMAIN_PAGES = [
     group: 'core',
     category: 'Core Platform',
     icon: '👕',
-    publicDesc: 'Browse 45+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, sports bras, and combat gear'
+    publicDesc: 'Browse 50+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, streetwear, sports bras, and combat gear'
   },
   {
     id: 'products-lifestyle-clothing',
@@ -45,6 +45,15 @@ export const DOMAIN_PAGES = [
     category: 'Core Platform',
     icon: '🧥',
     publicDesc: 'Comfy T-shirts, comfy shorts, heavyweight sweatshirts, zip-up hoodies, relaxed trousers, and breathable pique polo shirts'
+  },
+  {
+    id: 'products-streetwear',
+    name: 'Streetwear Apparel Catalog',
+    path: '/products/streetwear',
+    group: 'core',
+    category: 'Core Platform',
+    icon: '🔥',
+    publicDesc: 'Oversized boxy hoodies, heavyweight graphic tees, utility cargo pants, chenille varsity jackets, and fleece co-ord sets'
   },
   {
     id: 'products-teamwear',

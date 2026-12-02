@@ -27,8 +27,8 @@ export const defaultSEORegistry = {
   },
   '/products': {
     title: 'Custom Sportswear & Athletic Goods Catalog | Hare Sportswear Sialkot',
-    description: 'Browse 45+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, high-impact sports bras, seamless leggings, boxing gear, and sports balls.',
-    keywords: 'custom jerseys wholesale, wholesale activewear catalog, lifestyle clothing manufacturer, sports equipment manufacturer, private label gym wear',
+    description: 'Browse 50+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, streetwear, high-impact sports bras, seamless leggings, boxing gear, and sports balls.',
+    keywords: 'custom jerseys wholesale, wholesale activewear catalog, lifestyle clothing manufacturer, streetwear clothing factory, sports equipment manufacturer, private label gym wear',
     canonical: 'https://www.haresportswear.com/products'
   },
   '/products/lifestyle-clothing': {
@@ -36,6 +36,12 @@ export const defaultSEORegistry = {
     description: 'Private-label OEM/ODM lifestyle clothing manufacturer: comfy t-shirts, comfy shorts, heavyweight sweatshirts, zip-up hoodies, relaxed trousers, and breathable polo shirts from Sialkot.',
     keywords: 'lifestyle clothing manufacturer, comfy t-shirts wholesale, comfy shorts oem, custom sweatshirts factory, relaxed trousers supplier, polo shirts manufacturer sialkot',
     canonical: 'https://www.haresportswear.com/products/lifestyle-clothing'
+  },
+  '/products/streetwear': {
+    title: 'Custom Streetwear Manufacturer: Oversized Hoodies, Graphic Tees, Cargo Pants & Varsity Jackets | Hare Sportswear',
+    description: 'Heavyweight private-label streetwear manufacturer in Sialkot: 480 GSM boxy hoodies, 280 GSM graphic tees, utility cargo pants, chenille varsity jackets, and fleece co-ord sets.',
+    keywords: 'streetwear manufacturer sialkot, oversized boxy hoodie oem, heavyweight graphic tee factory, cargo pants wholesale, varsity jacket manufacturer, streetwear co-ord sets',
+    canonical: 'https://www.haresportswear.com/products/streetwear'
   },
   '/products/teamwear': {
     title: 'Custom Sublimated Teamwear & Sports Uniforms Manufacturer | Hare Sportswear',

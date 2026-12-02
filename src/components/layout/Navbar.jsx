@@ -86,6 +86,14 @@ export default function Navbar() {
       color: 'text-teal-600 bg-teal-50'
     },
     {
+      name: 'Streetwear',
+      path: '/products/streetwear',
+      desc: 'Oversized boxy hoodies, graphic tees, cargo pants, varsity jackets & fleece co-ords',
+      badge: '480 GSM Drop',
+      icon: Sparkles,
+      color: 'text-zinc-800 bg-zinc-100'
+    },
+    {
       name: 'Sports Caps & Headwear',
       path: '/products/sports-caps',
       desc: 'Laser-perforated baseball caps, athletic running visors & thermal beanies',
