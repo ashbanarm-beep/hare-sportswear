@@ -1,11 +1,21 @@
 export const categories = [
-  { id: 'all', name: 'All Products', count: 45 },
+  { id: 'all', name: 'All Products', count: 50 },
   { id: 'teamwear', name: 'Teamwear', count: 6 },
   { id: 'womens-activewear', name: "Sports Bras & Women's Activewear", count: 4 },
   { id: 'activewear', name: "Men's Activewear & Training", count: 5 },
   { id: 'lifestyle-clothing', name: 'Lifestyle Clothing', count: 6 },
+  { id: 'streetwear', name: 'Streetwear', count: 5 },
   { id: 'sports-caps', name: 'Sports Caps & Headwear', count: 3 },
   { id: 'equipment', name: 'Sports Equipment & Goods', count: 21 },
+];
+
+export const streetwearSubcategories = [
+  { id: 'all-streetwear', name: 'All Streetwear' },
+  { id: 'streetwear-hoodies', name: 'Oversized Hoodies' },
+  { id: 'streetwear-tees', name: 'Graphic & Boxy Tees' },
+  { id: 'cargo-pants', name: 'Cargo Pants' },
+  { id: 'varsity-jackets', name: 'Varsity Jackets' },
+  { id: 'streetwear-sets', name: 'Fleece Co-Ord Sets' },
 ];
 
 export const lifestyleSubcategories = [
@@ -76,7 +86,9 @@ export const materialTypes = [
   'Thermal Ribbed Acrylic / Elastane Knit',
   'High-Impact Carbon Fiber & EVA Cushion',
   '100% Combed Ring-Spun Cotton',
-  'Cotton-Polyester Pique Knit'
+  'Cotton-Polyester Pique Knit',
+  '420 GSM Melton Wool & Vegan Leather',
+  'Heavyweight Cotton Twill / Ripstop'
 ];
 
 export const products = [
@@ -1582,5 +1594,160 @@ export const products = [
       'Private Label Woven Neck Tags & Retail Polybags'
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-46',
+    name: 'Oversized Boxy Streetwear Hoodie',
+    category: 'streetwear',
+    subcategory: 'streetwear-hoodies',
+    gender: 'unisex',
+    sport: 'Streetwear / Urban Fashion',
+    badge: '480 GSM Boxy',
+    material: 'Heavyweight French Terry',
+    gsm: '460 - 500 GSM Heavy Fleece',
+    moq: '50 Pcs',
+    leadTime: '14-18 Days',
+    image: '/images/products/product-46-streetwear-hoodie.jpg',
+    gallery: [
+      '/images/products/product-46-streetwear-hoodie.jpg'
+    ],
+    description: 'Signature drop-shoulder boxy streetwear hoodie constructed from ultra-dense 460-500 GSM combed cotton fleece. Engineered with a structured no-drawstring or thick-cord double-layer hood, cropped-to-waist ribbing, and vintage-ready fabric face for luxury streetwear drops.',
+    features: [
+      'Ultra-heavyweight 460-500 GSM organic/combed cotton fleece construction',
+      'Dropped shoulder seams and boxy oversized streetwear pattern grading',
+      'Double-layered self-fabric hood that holds architectural volume',
+      'Heavy 2x2 cotton-elastane rib cuffs and waistband with reinforced coverstitch'
+    ],
+    customizationOptions: [
+      'High-Density Puff Print & Crackle Vintage Screen Printing',
+      'Sun-Fade, Acid Wash & Garment-Dyed Distressed Treatments',
+      'Chenille Applique, Tackle Twill & Heavy 3D Embroidery',
+      'Custom Woven Neck Labels, Hem Tags & Frosted Zip Polybags'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL']
+  },
+  {
+    id: 'prod-47',
+    name: 'Heavyweight Graphic Streetwear Tee',
+    category: 'streetwear',
+    subcategory: 'streetwear-tees',
+    gender: 'unisex',
+    sport: 'Streetwear / Skate / Drop-Culture',
+    badge: '280 GSM Heavy',
+    material: '100% Combed Ring-Spun Cotton',
+    gsm: '260 - 300 GSM Carded Jersey',
+    moq: '50 Pcs',
+    leadTime: '10-14 Days',
+    image: '/images/products/product-47-streetwear-tee.jpg',
+    gallery: [
+      '/images/products/product-47-streetwear-tee.jpg'
+    ],
+    description: 'Substantial 280 GSM heavyweight oversized streetwear t-shirt featuring a thick 1.2-inch mock-rib collar, elongated half-sleeves, and dry-hand carded cotton drape. Purpose-built as the ultimate canvas for oversized back prints, puff ink graphics, and boutique street labels.',
+    features: [
+      'Thick 260-300 GSM dry-hand cotton jersey with zero transparency',
+      'Chunky 1.2-inch high-recovery ribbed crew neckline',
+      'Boxy drop-shoulder silhouette with wider chest and sleeve openings',
+      'Pre-shrunk enzyme-treated fabric prevents twisting after washing'
+    ],
+    customizationOptions: [
+      'Oversized Front/Back Jumbo Screen Print, DTG & Puff Ink',
+      'Vintage Enzyme / Mineral Acid Wash & Raw Distressed Edges',
+      'Discharge Soft-Hand Printing & Metallic Foil Accents',
+      'Custom Printed Interior Neck Stamp & Woven Sleeve Clips'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-48',
+    name: 'Multi-Pocket Utility Cargo Pants',
+    category: 'streetwear',
+    subcategory: 'cargo-pants',
+    gender: 'unisex',
+    sport: 'Streetwear / Techwear / Utility',
+    badge: 'Utility Spec',
+    material: 'Heavyweight Cotton Twill / Ripstop',
+    gsm: '320 - 350 GSM Twill or Fleece',
+    moq: '50 Pcs',
+    leadTime: '14-18 Days',
+    image: '/images/products/product-48-cargo-pants.jpg',
+    gallery: [
+      '/images/products/product-48-cargo-pants.jpg'
+    ],
+    description: 'Street-ready multi-pocket cargo trousers combining structured utility styling with relaxed everyday mobility. Built with 3D expandable thigh bellows pockets, articulated knee darts, and adjustable bungee cord-lock hems or elasticated jogger cuffs.',
+    features: [
+      'Dual expandable 3D thigh cargo pockets with concealed snap/velcro flaps',
+      'Articulated knee pleats for unrestricted streetwear drape and movement',
+      'Elasticated waistband with braided contrast drawcord and belt loops',
+      'Reinforced double-needle felled seams and bar-tacked pocket stress points'
+    ],
+    customizationOptions: [
+      'Available in Heavy Cotton Twill, Ripstop Nylon, or Loopback Fleece',
+      'Custom Metal Snap Buttons, D-Rings & Branded Woven Webbing Straps',
+      'Bungee Cord-Lock Toggle Hem or Ribbed Elastic Cuff Finish',
+      'Custom Embroidery or Rubberized Silicone Pocket Badges'
+    ],
+    sizes: ['28 (XS)', '30 (S)', '32 (M)', '34 (L)', '36 (XL)', '38 (2XL)']
+  },
+  {
+    id: 'prod-49',
+    name: 'Chenille Patch Varsity Jacket',
+    category: 'streetwear',
+    subcategory: 'varsity-jackets',
+    gender: 'unisex',
+    sport: 'Streetwear / Collegiate / Outerwear',
+    badge: 'Flagship Piece',
+    material: '420 GSM Melton Wool & Vegan Leather',
+    gsm: '420 GSM Body + Quilted Lining',
+    moq: '30 Pcs',
+    leadTime: '16-22 Days',
+    image: '/images/products/product-49-varsity-jacket.jpg',
+    gallery: [
+      '/images/products/product-49-varsity-jacket.jpg'
+    ],
+    description: 'Flagship collegiate streetwear varsity bomber jacket crafted with a heavy 420 GSM brushed Melton wool-blend body, supple matte vegan leather sleeves, diamond-quilted satin interior, and custom striped knit trim. Engineered for high-margin streetwear capsules.',
+    features: [
+      'Heavyweight Melton wool-blend body paired with crack-resistant vegan or genuine leather sleeves',
+      'Diamond-quilted thermal polyfill satin lining with internal welt phone pocket',
+      'Custom yarn-dyed striped 2x2 ribbed collar, cuffs, and hem',
+      'Heavy-duty custom-engraved matte snap front closure'
+    ],
+    customizationOptions: [
+      'Custom Multi-Layer Chenille Patches & Chain-Stitch Embroidery',
+      'Full Sublimated or Jacquard Custom Satin Interior Lining',
+      'Custom Dyed Striped Knit Ribbing & Branded Metal Snaps',
+      'All-Fleece, Wool/PU, or Full-Leather Sleeve Configurations'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-50',
+    name: 'Heavyweight Streetwear Fleece Co-Ord Set',
+    category: 'streetwear',
+    subcategory: 'streetwear-sets',
+    gender: 'unisex',
+    sport: 'Streetwear / Capsule Drops / Lounge',
+    badge: 'Matched Set',
+    material: 'Heavyweight French Terry',
+    gsm: '420 GSM Brushed Fleece',
+    moq: '40 Sets',
+    leadTime: '14-18 Days',
+    image: '/images/products/product-50-streetwear-tracksuit.jpg',
+    gallery: [
+      '/images/products/product-50-streetwear-tracksuit.jpg'
+    ],
+    description: 'Coordinated two-piece streetwear tracksuit pairing an oversized boxy hoodie with matching wide-leg or cuffed stacked sweatpants. Dyed together in single dye-lots for 100% shade consistency across top and bottom garments.',
+    features: [
+      'Single-lot piece dyeing guarantees exact Pantone shade matching across hoodie & pants',
+      '420 GSM plush brushed cotton-blend fleece with smooth low-pill face',
+      'Boxy drop-shoulder top paired with deep-pocket relaxed or elastic-cuff bottoms',
+      'Heavy-gauge flatlock or twin-needle topstitching throughout'
+    ],
+    customizationOptions: [
+      'Tonal Puff Print, Reflective 3M Graphics & Direct Embroidery',
+      'Custom Pantone Dyeing (Earth Tones, Neon, Pastel, or Washed Charcoal)',
+      'Choice of Cropped Raw-Hem Hoodie, Pullover, or Stacked Pant Cut',
+      'Custom Co-Ord Branded Packaging & Hangtag Sets'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL']
   }
 ];
