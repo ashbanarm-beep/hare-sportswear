@@ -27,13 +27,13 @@ export const defaultSEORegistry = {
   },
   '/products': {
     title: 'Custom Sportswear & Athletic Goods Catalog | Hare Sportswear Sialkot',
-    description: 'Browse 44+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, high-impact sports bras, seamless leggings, boxing gear, and sports balls.',
+    description: 'Browse 45+ wholesale manufacturing styles: sublimated team match jerseys, lifestyle clothing, high-impact sports bras, seamless leggings, boxing gear, and sports balls.',
     keywords: 'custom jerseys wholesale, wholesale activewear catalog, lifestyle clothing manufacturer, sports equipment manufacturer, private label gym wear',
     canonical: 'https://www.haresportswear.com/products'
   },
   '/products/lifestyle-clothing': {
-    title: 'Custom Lifestyle Clothing Manufacturer: T-Shirts, Shorts, Sweatshirts, Trousers & Polos | Hare Sportswear',
-    description: 'Private-label OEM/ODM lifestyle clothing manufacturer: comfy t-shirts, comfy shorts, heavyweight sweatshirts, relaxed trousers, and breathable polo shirts from Sialkot.',
+    title: 'Custom Lifestyle Clothing Manufacturer: T-Shirts, Shorts, Sweatshirts, Hoodies, Trousers & Polos | Hare Sportswear',
+    description: 'Private-label OEM/ODM lifestyle clothing manufacturer: comfy t-shirts, comfy shorts, heavyweight sweatshirts, zip-up hoodies, relaxed trousers, and breathable polo shirts from Sialkot.',
     keywords: 'lifestyle clothing manufacturer, comfy t-shirts wholesale, comfy shorts oem, custom sweatshirts factory, relaxed trousers supplier, polo shirts manufacturer sialkot',
     canonical: 'https://www.haresportswear.com/products/lifestyle-clothing'
   },

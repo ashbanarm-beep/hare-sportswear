@@ -1,9 +1,9 @@
 export const categories = [
-  { id: 'all', name: 'All Products', count: 44 },
+  { id: 'all', name: 'All Products', count: 45 },
   { id: 'teamwear', name: 'Teamwear', count: 6 },
   { id: 'womens-activewear', name: "Sports Bras & Women's Activewear", count: 4 },
   { id: 'activewear', name: "Men's Activewear & Training", count: 5 },
-  { id: 'lifestyle-clothing', name: 'Lifestyle Clothing', count: 5 },
+  { id: 'lifestyle-clothing', name: 'Lifestyle Clothing', count: 6 },
   { id: 'sports-caps', name: 'Sports Caps & Headwear', count: 3 },
   { id: 'equipment', name: 'Sports Equipment & Goods', count: 21 },
 ];
@@ -13,6 +13,7 @@ export const lifestyleSubcategories = [
   { id: 'comfy-tshirts', name: 'Comfy T-Shirts' },
   { id: 'comfy-shorts', name: 'Comfy Shorts' },
   { id: 'sweatshirts', name: 'Sweatshirts' },
+  { id: 'zip-hoodies', name: 'Zip-Up Hoodies' },
   { id: 'relaxed-trousers', name: 'Relaxed Trousers' },
   { id: 'polo-shirts', name: 'Polo Shirts' },
 ];
@@ -1548,6 +1549,37 @@ export const products = [
       'Custom Jacquard Tipping on Collar & Sleeve Cuffs',
       'Laser-Engraved Branded Buttons & Woven Neck Label',
       '100% Cotton, CVC Pique, or Performance Dry-Fit Pique Options'
+    ],
+    sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+  },
+  {
+    id: 'prod-45',
+    name: 'Zip-Up Hoodies',
+    category: 'lifestyle-clothing',
+    subcategory: 'zip-hoodies',
+    gender: 'unisex',
+    sport: 'Lifestyle / Travel / Streetwear',
+    badge: 'Heavyweight',
+    material: 'Heavyweight French Terry',
+    gsm: '380 - 400 GSM Brushed Fleece',
+    moq: '50 Pcs',
+    leadTime: '12-16 Days',
+    image: '/images/products/product-45-zip-hoodie.jpg',
+    gallery: [
+      '/images/products/product-45-zip-hoodie.jpg'
+    ],
+    description: 'Versatile everyday full-zip lifestyle hoodie crafted from heavyweight washed cotton-rich fleece. Engineered with a smooth #5 YKK metal zipper, double-layer structured hood, split kangaroo pockets, and 2x2 ribbed trim for effortless layering and private-label streetwear.',
+    features: [
+      'Smooth-gliding heavy-duty #5 YKK antique metal or tonal resin zipper',
+      'Double-lined 3-panel hood with flat woven drawcords and metal eyelets',
+      'Split front kangaroo pockets with reinforced bar-tack stress points',
+      'Thick 2x2 cotton-spandex ribbed cuffs and hem for lasting recovery'
+    ],
+    customizationOptions: [
+      'Direct Tajima Embroidery, Puff Screen Print & Chenille Patches',
+      'Custom Engraved Zipper Pullers & Metal Aglets',
+      'Enzyme / Vintage Garment Wash & Custom Pantone Dyeing',
+      'Private Label Woven Neck Tags & Retail Polybags'
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
   }

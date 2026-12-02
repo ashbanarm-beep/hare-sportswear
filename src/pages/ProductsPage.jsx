@@ -359,7 +359,7 @@ export default function ProductsPage() {
               : selectedCategory === 'activewear'
                 ? "Engineered specifically for men's athletic training, heavy lifting, and gym streetwear. Strictly dedicated to men's cuts, reinforced bar-tacks, heavy French Terry, and compression rashguards with zero women's garments mixed in."
                 : selectedCategory === 'lifestyle-clothing'
-                  ? "Custom private-label lifestyle essentials including comfy t-shirts, French terry comfy shorts, heavyweight sweatshirts, relaxed trousers, and breathable pique polo shirts. Pre-shrunk, enzyme-washed cotton and poly-cotton blends tailored for brands and clubs."
+                  ? "Custom private-label lifestyle essentials including comfy t-shirts, French terry comfy shorts, heavyweight sweatshirts, zip-up hoodies, relaxed trousers, and breathable pique polo shirts. Pre-shrunk, enzyme-washed cotton and poly-cotton blends tailored for brands and clubs."
                   : selectedCategory === 'sports-caps'
                     ? "OEM / ODM custom sports caps, athletic running visors, and thermal knit beanies. Manufactured with laser-cut perforations, quick-dry performance sweatbands, and precision 3D Tajima embroidery for athletic teams, tournaments, and lifestyle brands."
                     : selectedCategory === 'equipment'

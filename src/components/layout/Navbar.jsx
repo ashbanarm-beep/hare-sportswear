@@ -80,7 +80,7 @@ export default function Navbar() {
     {
       name: 'Lifestyle Clothing',
       path: '/products/lifestyle-clothing',
-      desc: 'Comfy T-shirts, comfy shorts, sweatshirts, relaxed trousers & polo shirts',
+      desc: 'Comfy T-shirts, comfy shorts, sweatshirts, zip-up hoodies, relaxed trousers & polo shirts',
       badge: 'Lifestyle Line',
       icon: Shirt,
       color: 'text-teal-600 bg-teal-50'

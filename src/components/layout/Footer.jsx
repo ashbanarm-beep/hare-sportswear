@@ -183,7 +183,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/products" className="text-[#FF751F] hover:underline font-semibold flex items-center gap-1">
-                  <span>Explore 44-Product Catalog</span>
+                  <span>Explore 45-Product Catalog</span>
                   <ArrowRight className="w-3 h-3" />
                 </Link>
               </li>
